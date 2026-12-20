@@ -137,8 +137,6 @@ I'm always interested in connecting with creative people, exploring opportunitie
 
 📧 Email: developergauravmane@gmail.com
 
-📱 Contact: +91 9022589712
-
 🐙 GitHub: [@developergauravmane](https://github.com/developergauravmane)
 
 ---
